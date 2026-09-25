@@ -22,10 +22,12 @@ def find_average_loc(group: list[Vertex]) -> tuple[float, float]:
 
 
 @dataclass
-class VertexGroup:
+class OrdVertexGroup:
     letter: str
     collection: list[Vertex]
     loc_average: tuple[float, float] = field(init=False)
+    ord_num: int
 
     def __post_init__(self):
         self.loc_average = find_average_loc(self.collection)
+        self.ord_num = self.collection[0].ord_num
