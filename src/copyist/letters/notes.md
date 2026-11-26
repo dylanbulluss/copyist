@@ -1,0 +1,2 @@
+- after low poly letter created use curve fitting to generate a smoother letter
+-
